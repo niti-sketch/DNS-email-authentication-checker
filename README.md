@@ -61,4 +61,4 @@ Standards referenced: SPF (RFC 7208), DKIM (RFC 6376), DMARC (RFC 7489).
 
 ## Author
 
-Built by **Praniti (Niti) Giri** — Technical Support Engineer focused on API debugging, integrations, and customer-facing technical resolution.
+Built by **Praniti Giri** — Technical Support Engineer focused on API debugging, integrations, and customer-facing technical resolution.
